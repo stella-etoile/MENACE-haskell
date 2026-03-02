@@ -1,7 +1,5 @@
 
-# Final Project Report  
 ## MENACE in Haskell: A Purely Functional Reinforcement Learning System
-### Name: Stella Lee, CNET: kangheelee
 
 ## Overview
 
